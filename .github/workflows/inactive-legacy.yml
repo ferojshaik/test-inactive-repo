@@ -1,0 +1,11 @@
+name: Inactive Legacy Workflow
+
+on:
+  workflow_dispatch:
+
+jobs:
+  legacy-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Legacy placeholder
+        run: echo "This is intentionally manual and can be left unused."
